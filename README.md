@@ -3,7 +3,7 @@
 <br>
 
 <div align="center">
-  <img height="275" src="https://www.pngall.com/wp-content/uploads/12/Bloodborne-Transparent.png"/>
+  <img src="https://i.postimg.cc/KcBSMvVw/foguinho.png" width="320"/>
 </div>
 
 <div align="center">
