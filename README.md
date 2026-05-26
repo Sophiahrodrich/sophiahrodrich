@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,100:203a43&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F4C2C2,100:203a43&section=header"/>
 
 <br>
 
@@ -8,17 +8,18 @@
 
 <div align="center">
 
-<b>`Εντουάρντο`</b>
+<b>`Σοφία`</b>
 
 <samp>
 <br>
-Hi! I'm <b>Carlos Eduardo Peretiatko</b>
+Hi! I'm <b>Sophia Lorrane</b>
 <br>
 🎓 Bachelor in Computer Science | IFC
 <br>
-💻 Systems Development Technician | SENAI/SC
+💻 Advanced IT | IFC/SC
 <br>
-​🕶️​ Enthusiastic Game Developer | My Heart :3
+​🎨 front-end development|
+​
 </samp>
 
 </div>
@@ -27,14 +28,13 @@ Hi! I'm <b>Carlos Eduardo Peretiatko</b>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Iosevka&size=22&pause=1000&color=4FC3F7&center=true&width=800&lines=Brazilian+Computer+Science+Student;Java+Developer;Web+Development+Enthusiast;Passionate+about+Programming+and+Technology;Technology+Lover;Welcome+to+my+GitHub!"/>
+<img src="https://readme-typing-svg.demolab.com?font=Iosevka&size=22&pause=1000&color=F4C2C2&center=true&width=800&lines=Brazilian+Computer+Science+Student;Java+Developer;Web+Development+Enthusiast;Passionate+about+Programming+and+Technology;Technology+Lover;Welcome+to+my+GitHub!"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=carlos-peretiatko&theme=tokyonight&hide_border=true"/>
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=sophiahrodrich&theme=rose_pine&hide_border=true)](https://git.io/streak-stats)
 </div>
 
 <br>
@@ -61,9 +61,7 @@ Hi! I'm <b>Carlos Eduardo Peretiatko</b>
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-0f2027?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ed.peretiatko)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-eduardo-peretiatko-152a12313/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/(https://www.linkedin.com/in/sophialorren)-152a12313/)
 
 </div>
 
@@ -77,4 +75,4 @@ Hi! I'm <b>Carlos Eduardo Peretiatko</b>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,100:203a43&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:F4C2C2,100:203a43&section=footer"/>
